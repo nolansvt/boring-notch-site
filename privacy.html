@@ -79,7 +79,7 @@
     <a href="privacy.html" aria-current="page">English</a>
   </nav>
   <h1>Privacy policy</h1>
-  <p class="lede">boring notch — last updated: 23 September 2026</p>
+  <p class="lede">boring notch — last updated: 6 November 2026</p>
 
   <div class="card">
     boring notch collects no personal data. There is no account, no advertising, no
@@ -96,11 +96,15 @@
     <li>what is read from your calendar — displayed and then forgotten, never changed
       or saved;</li>
     <li>what Music and Spotify are playing, and their cover art;</li>
-    <li>the mixer's sound levels, computed live: no audio is recorded or kept.</li>
+    <li>the mixer's sound levels, computed live: no audio is recorded or kept;</li>
+    <li>your AirPods' battery levels, read from the signal they broadcast over
+      Bluetooth: nothing is paired, connected to or sent;</li>
+    <li>if you connect Claude Code, what its hooks report — a task finished, a
+      question — shown on the notch and then forgotten.</li>
   </ul>
 
   <h2>What the app looks up online</h2>
-  <p>Two things only, and never with an account, machine or user identifier:</p>
+  <p>Three things only, and never with an account, machine or user identifier:</p>
   <ul>
     <li><strong>Cover art.</strong> Spotify covers are downloaded from Spotify's image
       server, at the address Spotify provides for the track. When Music has no cover
@@ -109,13 +113,18 @@
     <li><strong>Lyrics</strong>, only if you turn them on (they are off by default):
       the app queries <strong>lrclib.net</strong>, an open community database, with the
       track's title and artist.</li>
+    <li><strong>The weather</strong>, from Apple's WeatherKit: your approximate
+      location (to about 3 km), or the city you type instead, is sent to get the
+      forecast. City names are looked up with Apple's geocoder. The app keeps no
+      history of your locations.</li>
   </ul>
   <p>Everything that comes back stays in memory and is never written to disk.</p>
 
   <h2>Permissions</h2>
   <p>Each permission the app asks for serves one feature, and declining it stops only
     that one: calendars to show your events, automation to control Music and Spotify,
-    system audio capture to set the volume app by app.</p>
+    system audio capture to set the volume app by app, your location for the
+    weather, Bluetooth for your AirPods' battery.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children, and collects no data from anyone, whatever
